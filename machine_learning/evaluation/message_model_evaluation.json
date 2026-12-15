@@ -1,0 +1,188 @@
+{
+  "trained_at_utc": "2026-12-10T13:51:36.505196+00:00",
+  "dataset": {
+    "source": "messages_dataset.csv",
+    "type": "Curated academic demonstration dataset (Indian & global scam corpus)",
+    "total_samples": 596,
+    "train_samples": 476,
+    "test_samples": 120,
+    "vocabulary_size": 1991,
+    "limitation_note": "Metrics are computed on a held-out 20% stratified split of the curated demonstration corpus. Real-world production accuracy requires continual retraining on large, live threat feeds."
+  },
+  "primary_model": "Logistic Regression",
+  "models": {
+    "logistic_regression": {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.9583,
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1_score": 0.96,
+      "roc_auc": 0.9989,
+      "confusion_matrix": {
+        "labels": [
+          "Legitimate (0)",
+          "Scam (1)"
+        ],
+        "matrix": [
+          [
+            55,
+            5
+          ],
+          [
+            0,
+            60
+          ]
+        ]
+      },
+      "classification_report": {
+        "Legitimate": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9565217391304348,
+          "support": 60.0
+        },
+        "Scam": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1-score": 0.96,
+          "support": 60.0
+        },
+        "accuracy": 0.9583333333333334,
+        "macro avg": {
+          "precision": 0.9615384615384616,
+          "recall": 0.9583333333333333,
+          "f1-score": 0.9582608695652174,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9615384615384616,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9582608695652174,
+          "support": 120.0
+        }
+      },
+      "cv_5fold_f1_mean": 0.9736,
+      "cv_5fold_f1_std": 0.0148
+    },
+    "naive_bayes_baseline": {
+      "model_name": "Multinomial Naive Bayes (Baseline)",
+      "accuracy": 0.9667,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1_score": 0.9677,
+      "roc_auc": 0.9981,
+      "confusion_matrix": {
+        "labels": [
+          "Legitimate (0)",
+          "Scam (1)"
+        ],
+        "matrix": [
+          [
+            56,
+            4
+          ],
+          [
+            0,
+            60
+          ]
+        ]
+      },
+      "classification_report": {
+        "Legitimate": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 60.0
+        },
+        "Scam": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 60.0
+        },
+        "accuracy": 0.9666666666666667,
+        "macro avg": {
+          "precision": 0.96875,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9666295884315907,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.96875,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9666295884315907,
+          "support": 120.0
+        }
+      }
+    },
+    "svm_comparison": {
+      "model_name": "Support Vector Machine (Calibrated LinearSVC)",
+      "accuracy": 0.975,
+      "precision": 0.9524,
+      "recall": 1.0,
+      "f1_score": 0.9756,
+      "roc_auc": 0.9989,
+      "confusion_matrix": {
+        "labels": [
+          "Legitimate (0)",
+          "Scam (1)"
+        ],
+        "matrix": [
+          [
+            57,
+            3
+          ],
+          [
+            0,
+            60
+          ]
+        ]
+      },
+      "classification_report": {
+        "Legitimate": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1-score": 0.9743589743589743,
+          "support": 60.0
+        },
+        "Scam": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 60.0
+        },
+        "accuracy": 0.975,
+        "macro avg": {
+          "precision": 0.9761904761904762,
+          "recall": 0.975,
+          "f1-score": 0.9749843652282677,
+          "support": 120.0
+        },
+        "weighted avg": {
+          "precision": 0.9761904761904762,
+          "recall": 0.975,
+          "f1-score": 0.9749843652282676,
+          "support": 120.0
+        }
+      }
+    }
+  },
+  "category_classifier": {
+    "model_name": "Scam Category Classifier (Logistic Regression)",
+    "num_categories": 10,
+    "categories": [
+      "Banking Fraud",
+      "Delivery and Courier Scams",
+      "Fake Customer Support",
+      "Fake Job Offers",
+      "Investment Scams",
+      "KYC Update Scam",
+      "Lottery and Prize Scams",
+      "OTP Theft",
+      "Phishing Attacks",
+      "UPI Payment Fraud"
+    ],
+    "accuracy": 0.9833,
+    "macro_f1": 0.9832
+  }
+}

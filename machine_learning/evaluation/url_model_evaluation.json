@@ -1,0 +1,238 @@
+{
+  "trained_at_utc": "2026-12-10T13:51:48.236789+00:00",
+  "dataset": {
+    "source": "urls_dataset.csv",
+    "type": "Curated academic demonstration dataset (offline lexical URL features)",
+    "total_samples": 700,
+    "train_samples": 560,
+    "test_samples": 140,
+    "num_features": 24,
+    "feature_names": [
+      "url_length",
+      "hostname_length",
+      "path_length",
+      "query_length",
+      "num_dots",
+      "num_hyphens",
+      "num_underscores",
+      "num_slashes",
+      "num_question_marks",
+      "num_equals",
+      "num_at_symbols",
+      "num_special_chars",
+      "num_digits",
+      "digit_ratio",
+      "has_ip_address",
+      "uses_https",
+      "has_double_slash_redirect",
+      "num_subdomains",
+      "is_shortened_url",
+      "suspicious_keyword_count",
+      "has_suspicious_tld",
+      "brand_impersonation_flag",
+      "url_entropy",
+      "has_non_standard_port"
+    ],
+    "limitation_note": "Evaluated strictly on offline lexical/structural URL features from the curated demonstration corpus. Does not inspect live page HTML or DNS."
+  },
+  "primary_model": "Random Forest Classifier",
+  "models": {
+    "random_forest": {
+      "model_name": "Random Forest Classifier",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": {
+        "labels": [
+          "Benign (0)",
+          "Malicious/Phishing (1)"
+        ],
+        "matrix": [
+          [
+            70,
+            0
+          ],
+          [
+            0,
+            70
+          ]
+        ]
+      },
+      "classification_report": {
+        "Benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "Malicious": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        }
+      },
+      "cv_5fold_f1_mean": 1.0,
+      "cv_5fold_f1_std": 0.0,
+      "top_feature_importances": [
+        {
+          "feature": "brand_impersonation_flag",
+          "importance": 0.1874
+        },
+        {
+          "feature": "digit_ratio",
+          "importance": 0.1455
+        },
+        {
+          "feature": "num_digits",
+          "importance": 0.1044
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "importance": 0.099
+        },
+        {
+          "feature": "num_special_chars",
+          "importance": 0.0854
+        },
+        {
+          "feature": "url_length",
+          "importance": 0.0845
+        },
+        {
+          "feature": "num_hyphens",
+          "importance": 0.0565
+        },
+        {
+          "feature": "uses_https",
+          "importance": 0.055
+        },
+        {
+          "feature": "hostname_length",
+          "importance": 0.0435
+        },
+        {
+          "feature": "is_shortened_url",
+          "importance": 0.0415
+        }
+      ]
+    },
+    "logistic_regression_baseline": {
+      "model_name": "Logistic Regression (Baseline)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": {
+        "labels": [
+          "Benign (0)",
+          "Malicious/Phishing (1)"
+        ],
+        "matrix": [
+          [
+            70,
+            0
+          ],
+          [
+            0,
+            70
+          ]
+        ]
+      },
+      "classification_report": {
+        "Benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "Malicious": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        }
+      }
+    },
+    "svm_comparison": {
+      "model_name": "Support Vector Machine (RBF SVC)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": {
+        "labels": [
+          "Benign (0)",
+          "Malicious/Phishing (1)"
+        ],
+        "matrix": [
+          [
+            70,
+            0
+          ],
+          [
+            0,
+            70
+          ]
+        ]
+      },
+      "classification_report": {
+        "Benign": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "Malicious": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 70.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 140.0
+        }
+      }
+    }
+  }
+}

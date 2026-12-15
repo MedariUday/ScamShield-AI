@@ -1,0 +1,94 @@
+{
+  "dataset_notice": "Curated demonstration corpus for B.Tech major project evaluation. Metrics reflect performance on this dataset and should be validated on external production datasets prior to real-world deployment.",
+  "messages_dataset": {
+    "total_samples": 596,
+    "missing_values": 0,
+    "class_distribution": {
+      "legitimate_0": 298,
+      "scam_1": 298
+    },
+    "category_distribution": {
+      "Legitimate": 298,
+      "KYC Update Scam": 30,
+      "Fake Customer Support": 30,
+      "Investment Scams": 30,
+      "Fake Job Offers": 30,
+      "Delivery and Courier Scams": 30,
+      "Banking Fraud": 30,
+      "Phishing Attacks": 30,
+      "UPI Payment Fraud": 30,
+      "Lottery and Prize Scams": 30,
+      "OTP Theft": 28
+    },
+    "avg_char_length_by_class": {
+      "legitimate": 91.83,
+      "scam": 163.0
+    },
+    "avg_word_count_by_class": {
+      "legitimate": 14.77,
+      "scam": 22.4
+    }
+  },
+  "urls_dataset": {
+    "total_samples": 700,
+    "missing_values": 0,
+    "class_distribution": {
+      "benign_0": 350,
+      "malicious_1": 350
+    },
+    "feature_means_by_class": {
+      "benign": {
+        "url_length": 34.906,
+        "hostname_length": 12.691,
+        "path_length": 13.34,
+        "query_length": 0.857,
+        "num_dots": 1.474,
+        "num_hyphens": 0.254,
+        "num_underscores": 0.0,
+        "num_slashes": 3.609,
+        "num_question_marks": 0.057,
+        "num_equals": 0.057,
+        "num_at_symbols": 0.0,
+        "num_special_chars": 1.369,
+        "num_digits": 0.434,
+        "digit_ratio": 0.01,
+        "has_ip_address": 0.0,
+        "uses_https": 0.96,
+        "has_double_slash_redirect": 0.0,
+        "num_subdomains": 0.074,
+        "is_shortened_url": 0.0,
+        "suspicious_keyword_count": 0.414,
+        "has_suspicious_tld": 0.0,
+        "brand_impersonation_flag": 0.0,
+        "url_entropy": 3.743,
+        "has_non_standard_port": 0.0
+      },
+      "malicious": {
+        "url_length": 66.9,
+        "hostname_length": 26.903,
+        "path_length": 20.597,
+        "query_length": 10.0,
+        "num_dots": 2.886,
+        "num_hyphens": 2.374,
+        "num_underscores": 0.074,
+        "num_slashes": 4.394,
+        "num_question_marks": 0.609,
+        "num_equals": 0.794,
+        "num_at_symbols": 0.091,
+        "num_special_chars": 5.263,
+        "num_digits": 6.634,
+        "digit_ratio": 0.11,
+        "has_ip_address": 0.169,
+        "uses_https": 0.22,
+        "has_double_slash_redirect": 0.109,
+        "num_subdomains": 1.074,
+        "is_shortened_url": 0.166,
+        "suspicious_keyword_count": 4.206,
+        "has_suspicious_tld": 0.666,
+        "brand_impersonation_flag": 0.86,
+        "url_entropy": 4.232,
+        "has_non_standard_port": 0.1
+      }
+    }
+  }
+}
